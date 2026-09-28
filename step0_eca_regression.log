@@ -1,0 +1,104 @@
+Device: cpu; rules=88; width=64; tau_max=32; runs/rule=10
+
+Tau_max=32: running full selected rule set (10 runs/rule)...
+rule   0: epiplexity=0.000000±0.000000 residual=0.000000±0.000000
+rule   1: epiplexity=4.663064±0.189751 residual=0.000000±0.000000
+rule   2: epiplexity=1.693328±0.142777 residual=0.102397±0.000688
+rule   3: epiplexity=9.888324±0.440726 residual=0.177654±0.001194
+rule   4: epiplexity=2.025128±0.068308 residual=0.000000±0.000000
+rule   5: epiplexity=6.044822±0.132565 residual=0.000000±0.000000
+rule   6: epiplexity=8.358219±0.276633 residual=0.166435±0.000834
+rule   7: epiplexity=7.615881±0.298955 residual=0.191931±0.000529
+rule   8: epiplexity=0.000000±0.000000 residual=0.000000±0.000000
+rule   9: epiplexity=34.772842±0.718792 residual=0.173841±0.001550
+rule  10: epiplexity=4.224429±0.344467 residual=0.174412±0.000958
+rule  11: epiplexity=10.828071±2.803641 residual=0.220402±0.000474
+rule  12: epiplexity=2.358353±0.066842 residual=0.000000±0.000000
+rule  13: epiplexity=2.216241±0.035298 residual=0.000000±0.000000
+rule  14: epiplexity=17.652676±0.893551 residual=0.161699±0.003015
+rule  15: epiplexity=19.957510±1.205394 residual=0.234123±0.000016
+rule  18: epiplexity=18.970564±0.771890 residual=0.108927±0.001983
+rule  19: epiplexity=2.579533±0.099842 residual=0.000000±0.000000
+rule  22: epiplexity=35.538970±1.266415 residual=0.205999±0.000795
+rule  23: epiplexity=2.587374±0.100605 residual=0.000000±0.000000
+rule  24: epiplexity=2.058440±0.127420 residual=0.141839±0.000718
+rule  25: epiplexity=42.871056±1.151184 residual=0.123454±0.002496
+rule  26: epiplexity=17.625986±0.630889 residual=0.219711±0.000182
+rule  27: epiplexity=18.648151±0.755985 residual=0.209381±0.000180
+rule  28: epiplexity=5.457290±0.160957 residual=0.000000±0.000000
+rule  29: epiplexity=6.500156±0.202235 residual=0.000000±0.000000
+rule  30: epiplexity=24.911679±1.061981 residual=0.234159±0.000009
+rule  32: epiplexity=0.000000±0.000000 residual=0.000000±0.000000
+rule  33: epiplexity=5.268067±0.186347 residual=0.000000±0.000000
+rule  34: epiplexity=3.183308±0.189007 residual=0.174937±0.000920
+rule  35: epiplexity=16.363867±3.248641 residual=0.183351±0.000587
+rule  36: epiplexity=1.498449±0.054686 residual=0.000000±0.000000
+rule  37: epiplexity=4.927919±0.157142 residual=0.000000±0.000000
+rule  38: epiplexity=9.649368±0.470200 residual=0.188085±0.000729
+rule  40: epiplexity=0.000000±0.000000 residual=0.000000±0.000000
+rule  41: epiplexity=33.637216±2.005414 residual=0.207226±0.000275
+rule  42: epiplexity=11.700388±0.634608 residual=0.218167±0.000481
+rule  43: epiplexity=24.888819±1.250791 residual=0.160170±0.003625
+rule  44: epiplexity=2.040129±0.052006 residual=0.000000±0.000000
+rule  45: epiplexity=25.252509±1.330340 residual=0.234156±0.000010
+rule  46: epiplexity=3.986588±0.191999 residual=0.214611±0.000473
+rule  50: epiplexity=2.520396±0.084652 residual=0.000000±0.000000
+rule  51: epiplexity=2.978841±0.152861 residual=0.000000±0.000000
+rule  54: epiplexity=36.632837±0.966944 residual=0.104748±0.002512
+rule  56: epiplexity=6.737855±2.995382 residual=0.212098±0.000308
+rule  57: epiplexity=7.112299±0.687133 residual=0.142324±0.002613
+rule  58: epiplexity=16.429351±0.975909 residual=0.201127±0.001000
+rule  60: epiplexity=0.000000±0.000000 residual=0.000000±0.000000
+rule  62: epiplexity=21.770838±0.632669 residual=0.043768±0.002980
+rule  72: epiplexity=2.029851±0.079612 residual=0.000000±0.000000
+rule  73: epiplexity=37.368628±1.143423 residual=0.069946±0.001894
+rule  74: epiplexity=12.890456±0.441192 residual=0.198865±0.000717
+rule  76: epiplexity=2.812978±0.125494 residual=0.000000±0.000000
+rule  77: epiplexity=2.520567±0.085201 residual=0.000000±0.000000
+rule  78: epiplexity=2.245054±0.061106 residual=0.000000±0.000000
+rule  90: epiplexity=0.000000±0.000000 residual=0.000000±0.000000
+rule  94: epiplexity=16.965090±0.310328 residual=0.004068±0.000175
+rule 104: epiplexity=1.526775±0.059240 residual=0.000000±0.000000
+rule 105: epiplexity=27.050511±0.968387 residual=0.226344±0.000012
+rule 106: epiplexity=25.540527±1.293108 residual=0.234156±0.000009
+rule 108: epiplexity=7.929856±0.280062 residual=0.000001±0.000000
+rule 110: epiplexity=63.023040±0.921410 residual=0.095263±0.001618
+rule 122: epiplexity=23.093629±0.970188 residual=0.188123±0.003013
+rule 126: epiplexity=23.111951±0.908419 residual=0.183515±0.005162
+rule 128: epiplexity=0.000000±0.000000 residual=0.000000±0.000000
+rule 130: epiplexity=1.915999±0.129721 residual=0.129310±0.000692
+rule 132: epiplexity=2.187388±0.065184 residual=0.000000±0.000000
+rule 134: epiplexity=12.725338±6.091502 residual=0.183105±0.000403
+rule 136: epiplexity=0.000000±0.000000 residual=0.000000±0.000000
+rule 138: epiplexity=8.850589±0.405472 residual=0.217910±0.000379
+rule 140: epiplexity=2.358153±0.067409 residual=0.000000±0.000000
+rule 142: epiplexity=25.094962±1.126174 residual=0.161607±0.003835
+rule 146: epiplexity=18.906518±0.535894 residual=0.109356±0.002767
+rule 150: epiplexity=26.991460±1.138393 residual=0.226345±0.000008
+rule 152: epiplexity=2.354344±0.088993 residual=0.139741±0.000337
+rule 154: epiplexity=24.724701±1.365956 residual=0.234147±0.000007
+rule 156: epiplexity=5.502844±0.162720 residual=0.000000±0.000000
+rule 160: epiplexity=0.000000±0.000000 residual=0.000000±0.000000
+rule 162: epiplexity=3.166785±0.268203 residual=0.205838±0.000305
+rule 164: epiplexity=1.666183±0.051238 residual=0.000000±0.000000
+rule 168: epiplexity=0.000000±0.000000 residual=0.000000±0.000000
+rule 170: epiplexity=19.458635±1.401297 residual=0.234143±0.000016
+rule 172: epiplexity=1.893550±0.052689 residual=0.000000±0.000000
+rule 178: epiplexity=2.520538±0.085294 residual=0.000000±0.000000
+rule 184: epiplexity=15.285765±0.887211 residual=0.163655±0.003557
+rule 200: epiplexity=2.768918±0.137068 residual=0.000000±0.000000
+rule 204: epiplexity=2.979285±0.153541 residual=0.000000±0.000000
+rule 232: epiplexity=2.587268±0.099372 residual=0.000000±0.000000
+Traceback (most recent call last):
+  File "/Users/linus/Library/CloudStorage/pr/projects/cellStates/patternFormation/epiplexity/learnable-novelty/src/eca.py", line 171, in <module>
+    main()
+  File "/Users/linus/Library/CloudStorage/pr/projects/cellStates/patternFormation/epiplexity/learnable-novelty/src/eca.py", line 167, in main
+    run_eca()
+  File "/Users/linus/Library/CloudStorage/pr/projects/cellStates/patternFormation/epiplexity/learnable-novelty/src/eca.py", line 153, in run_eca
+    eca_plot.plot_combined(
+  File "/Users/linus/Library/CloudStorage/pr/projects/cellStates/patternFormation/epiplexity/learnable-novelty/src/plot/eca.py", line 219, in plot_combined
+    colors = [_class_color(rule) for rule in pool_rules]
+              ^^^^^^^^^^^^^^^^^^
+  File "/Users/linus/Library/CloudStorage/pr/projects/cellStates/patternFormation/epiplexity/learnable-novelty/src/plot/eca.py", line 58, in _class_color
+    raise KeyError(
+KeyError: 'ECA rule 43 has no Wolfram class in WOLFRAM_CLASS; add it before plotting rather than letting it fall through to grey.'

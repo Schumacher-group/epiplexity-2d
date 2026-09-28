@@ -1,0 +1,13 @@
+done DayNight (B3678/S34678)    t8=24.0  t16=41.7  t32=71.0  t64=112.8  t128=158.9
+done HighLife (B36/S23)         t8=26.0  t16=42.2  t32=67.2  t64=101.2  t128=140.6
+done Life (B3/S23)              t8=27.5  t16=42.9  t32=66.4  t64=97.9  t128=135.4
+done Seeds (B2/S)               t8=23.6  t16=37.9  t32=62.5  t64=100.3  t128=152.1
+done Vote (B5678/S45678)        t8=5.1  t16=5.9  t32=6.7  t64=7.5  t128=8.4
+done LwoD (B3/S012345678)       t8=5.2  t16=5.7  t32=6.2  t64=6.7  t128=7.2
+done Maze (B3/S12345)           t8=6.0  t16=6.9  t32=7.8  t64=8.9  t128=10.0
+done Stains (B3678/S235678)     t8=3.6  t16=4.5  t32=5.4  t64=6.3  t128=7.3
+done Null (B/S)                 t8=0.0  t16=0.0  t32=0.0  t64=0.0  t128=0.0
+done Coral (B3/S45678)          t8=20.1  t16=31.5  t32=47.4  t64=64.6  t128=79.6
+done Diamoeba (B35678/S5678)    t8=26.3  t16=44.7  t32=76.3  t64=123.2  t128=172.5
+done Serviettes (B234/S)        t8=27.9  t16=41.8  t32=65.8  t64=102.9  t128=155.4
+wrote /Users/linus/Library/CloudStorage/pr/projects/cellStates/patternFormation/epiplexity/exp2d/../results2d/c1_tau_extension.csv

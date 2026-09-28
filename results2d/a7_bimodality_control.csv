@@ -1,0 +1,10 @@
+rule_name,rule,subset,match_n,n_runs,mean_subset_size,epiplexity_mean,epiplexity_std,seed_scheme
+Diamoeba (B35678/S5678),B35678/S5678,full ensemble,128,5,512.0,28.268434,2.152702,"reservoir=SEED+1000*run, data=SEED+100000*run, SEED=0"
+Diamoeba (B35678/S5678),B35678/S5678,alive only,128,5,158.4,26.114466,1.612794,"reservoir=SEED+1000*run, data=SEED+100000*run, SEED=0"
+Diamoeba (B35678/S5678),B35678/S5678,dead or saturated only,128,5,353.6,21.937247,1.928056,"reservoir=SEED+1000*run, data=SEED+100000*run, SEED=0"
+Life (B3/S23),B3/S23,full ensemble,128,5,512.0,20.073149,1.146143,"reservoir=SEED+1000*run, data=SEED+100000*run, SEED=0"
+Life (B3/S23),B3/S23,alive only,128,5,428.2,19.663109,1.103136,"reservoir=SEED+1000*run, data=SEED+100000*run, SEED=0"
+DayNight (B3678/S34678),B3678/S34678,full ensemble,128,5,512.0,22.341055,0.994938,"reservoir=SEED+1000*run, data=SEED+100000*run, SEED=0"
+DayNight (B3678/S34678),B3678/S34678,alive only,128,5,457.4,21.784877,0.862636,"reservoir=SEED+1000*run, data=SEED+100000*run, SEED=0"
+Serviettes (B234/S),B234/S,full ensemble,128,5,512.0,21.454991,0.394945,"reservoir=SEED+1000*run, data=SEED+100000*run, SEED=0"
+Serviettes (B234/S),B234/S,alive only,128,5,512.0,21.479427,0.900993,"reservoir=SEED+1000*run, data=SEED+100000*run, SEED=0"

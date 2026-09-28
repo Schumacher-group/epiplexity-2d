@@ -1,0 +1,2 @@
+rule,role,activity,density,alive_fraction,match_n,n_runs,epiplexity_mean,epiplexity_std
+B35678/S5678,target,0.04643,0.27616,0.310,128,10,25.242966,1.481695

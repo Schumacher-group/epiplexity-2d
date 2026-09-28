@@ -1,0 +1,13 @@
+diff --git a/src/plot/eca.py b/src/plot/eca.py
+index 078355d..9d6779b 100644
+--- a/src/plot/eca.py
++++ b/src/plot/eca.py
+@@ -32,7 +32,7 @@ from systems.eca import evolve_eca_np
+ # Wolfram, *A New Kind of Science* (2002). Rule 25 is not classified there; it is
+ # taken as class II following Vispoel et al., Physica D 432 (2022) 133074.
+ WOLFRAM_CLASS = {
+-    1: 2, 2: 2, 3: 2, 9: 2, 15: 2, 25: 2, 73: 2, 142: 2, 154: 2, 170: 2,
++    1: 2, 2: 2, 3: 2, 9: 2, 15: 2, 25: 2, 43: 2, 73: 2, 142: 2, 154: 2, 170: 2,
+     22: 3, 30: 3, 45: 3, 105: 3, 150: 3,
+     41: 4, 54: 4, 106: 4, 110: 4,
+ }

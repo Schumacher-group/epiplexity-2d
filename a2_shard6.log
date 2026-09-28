@@ -1,0 +1,5 @@
+Vote (B5678/S45678)        b=0     chi=1.038 gain=1.555 -> chi=1.024 | S  13.033 ->  13.990
+Vote (B5678/S45678)        b=32    chi=1.046 gain=0.576 -> chi=1.029 | S   6.529 ->   6.640
+Vote (B5678/S45678)        b=128   chi=1.046 gain=0.576 -> chi=1.029 | S   6.527 ->   6.638
+Vote (B5678/S45678)        b=1000  chi=1.046 gain=0.576 -> chi=1.029 | S   6.527 ->   6.638
+wrote /Users/linus/Library/CloudStorage/pr/projects/cellStates/patternFormation/epiplexity/exp2d/../results2d/a2_shard6.csv

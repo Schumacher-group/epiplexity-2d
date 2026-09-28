@@ -1,0 +1,17 @@
+daynight_frozen      density=0.493 S=   5.899 ± 0.485
+life_ash             density=0.035 S=   5.346 ± 0.928
+life_ash_perm        density=0.035 S=   5.335 ± 0.760
+ising_T1.5           density=0.492 S=   6.075 ± 0.502
+ising_T2.0           density=0.497 S=   6.636 ± 0.778
+ising_T2.269         density=0.504 S=   6.832 ± 0.861
+ising_T2.5           density=0.499 S=   6.903 ± 0.861
+ising_T3.5           density=0.500 S=   6.896 ± 0.781
+grf_L1.0             density=0.036 S=   5.590 ± 0.913
+grf_L2.0             density=0.036 S=   5.652 ± 0.852
+grf_L4.0             density=0.036 S=   5.446 ± 0.833
+grf_L8.0             density=0.036 S=   5.309 ± 0.788
+grfd_L1.0            density=0.520 S=   6.926 ± 0.770
+grfd_L2.0            density=0.520 S=   6.724 ± 0.839
+grfd_L4.0            density=0.520 S=   6.422 ± 0.828
+grfd_L8.0            density=0.520 S=   6.241 ± 0.773
+wrote /Users/linus/Library/CloudStorage/pr/projects/cellStates/patternFormation/epiplexity/exp2d/../results2d/a3_static_textures.csv

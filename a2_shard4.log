@@ -1,0 +1,5 @@
+LwoD (B3/S012345678)       b=0     chi=1.039 gain=1.559 -> chi=1.025 | S   9.652 ->  10.923
+LwoD (B3/S012345678)       b=32    chi=1.042 gain=1.748 -> chi=1.032 | S   6.107 ->   6.179
+LwoD (B3/S012345678)       b=128   chi=1.042 gain=1.748 -> chi=1.032 | S   6.107 ->   6.179
+LwoD (B3/S012345678)       b=1000  chi=1.042 gain=1.748 -> chi=1.032 | S   6.107 ->   6.179
+wrote /Users/linus/Library/CloudStorage/pr/projects/cellStates/patternFormation/epiplexity/exp2d/../results2d/a2_shard4.csv

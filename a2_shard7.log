@@ -1,0 +1,5 @@
+Stains (B3678/S235678)     b=0     chi=1.039 gain=1.550 -> chi=1.024 | S   9.606 ->  12.074
+Stains (B3678/S235678)     b=32    chi=1.042 gain=2.550 -> chi=1.041 | S   4.549 ->   4.950
+Stains (B3678/S235678)     b=128   chi=1.042 gain=2.550 -> chi=1.041 | S   4.549 ->   4.950
+Stains (B3678/S235678)     b=1000  chi=1.042 gain=2.550 -> chi=1.041 | S   4.549 ->   4.950
+wrote /Users/linus/Library/CloudStorage/pr/projects/cellStates/patternFormation/epiplexity/exp2d/../results2d/a2_shard7.csv

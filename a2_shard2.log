@@ -1,0 +1,9 @@
+DayNight (B3678/S34678)    b=0     chi=1.039 gain=1.550 -> chi=1.024 | S  12.194 ->  16.877
+DayNight (B3678/S34678)    b=32    chi=1.041 gain=0.558 -> chi=1.024 | S  15.563 ->  18.452
+DayNight (B3678/S34678)    b=128   chi=1.051 gain=0.576 -> chi=1.036 | S  17.795 ->  20.607
+DayNight (B3678/S34678)    b=1000  chi=1.046 gain=0.670 -> chi=1.040 | S  23.566 ->  25.912
+Coral (B3/S45678)          b=0     chi=1.038 gain=1.559 -> chi=1.024 | S  17.372 ->  20.816
+Coral (B3/S45678)          b=32    chi=1.051 gain=0.616 -> chi=1.032 | S  20.740 ->  23.419
+Coral (B3/S45678)          b=128   chi=1.039 gain=1.735 -> chi=1.034 | S  15.816 ->  18.654
+Coral (B3/S45678)          b=1000  chi=1.043 gain=2.067 -> chi=1.040 | S  11.206 ->  13.416
+wrote /Users/linus/Library/CloudStorage/pr/projects/cellStates/patternFormation/epiplexity/exp2d/../results2d/a2_shard2.csv

@@ -1,0 +1,10 @@
+# Upstream code (Zhang & Levin), cloned separately; see README
+learnable-novelty/
+
+# Environments and caches
+.venv/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store

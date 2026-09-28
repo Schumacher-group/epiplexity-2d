@@ -1,0 +1,9 @@
+Seeds (B2/S)               b=0     chi=1.039 gain=1.555 -> chi=1.024 | S  13.407 ->  17.826
+Seeds (B2/S)               b=32    chi=1.040 gain=0.558 -> chi=1.021 | S  12.727 ->  16.160
+Seeds (B2/S)               b=128   chi=1.040 gain=0.553 -> chi=1.020 | S  12.846 ->  16.440
+Seeds (B2/S)               b=1000  chi=1.040 gain=0.553 -> chi=1.020 | S  12.574 ->  16.043
+Diamoeba (B35678/S5678)    b=0     chi=1.038 gain=1.559 -> chi=1.024 | S  17.202 ->  19.777
+Diamoeba (B35678/S5678)    b=32    chi=1.056 gain=0.607 -> chi=1.037 | S  22.502 ->  24.989
+Diamoeba (B35678/S5678)    b=128   chi=1.049 gain=0.803 -> chi=1.045 | S  25.215 ->  27.435
+Diamoeba (B35678/S5678)    b=1000  chi=1.050 gain=0.807 -> chi=1.046 | S   8.807 ->   8.728
+wrote /Users/linus/Library/CloudStorage/pr/projects/cellStates/patternFormation/epiplexity/exp2d/../results2d/a2_shard3.csv

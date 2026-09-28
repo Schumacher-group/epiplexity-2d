@@ -1,0 +1,9 @@
+HighLife (B36/S23)         b=0     chi=1.039 gain=1.555 -> chi=1.025 | S  13.252 ->  17.347
+HighLife (B36/S23)         b=32    chi=1.049 gain=0.580 -> chi=1.028 | S  15.444 ->  18.628
+HighLife (B36/S23)         b=128   chi=1.058 gain=0.663 -> chi=1.037 | S  16.238 ->  19.780
+HighLife (B36/S23)         b=1000  chi=1.065 gain=0.758 -> chi=1.046 | S  14.467 ->  16.719
+Serviettes (B234/S)        b=0     chi=1.039 gain=1.555 -> chi=1.025 | S  17.463 ->  21.920
+Serviettes (B234/S)        b=32    chi=1.036 gain=0.558 -> chi=1.018 | S  17.325 ->  21.569
+Serviettes (B234/S)        b=128   chi=1.037 gain=0.549 -> chi=1.018 | S  17.397 ->  21.573
+Serviettes (B234/S)        b=1000  chi=1.037 gain=0.558 -> chi=1.018 | S  17.293 ->  21.296
+wrote /Users/linus/Library/CloudStorage/pr/projects/cellStates/patternFormation/epiplexity/exp2d/../results2d/a2_shard1.csv

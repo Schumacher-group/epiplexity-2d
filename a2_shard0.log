@@ -1,0 +1,9 @@
+Life (B3/S23)              b=0     chi=1.039 gain=1.555 -> chi=1.024 | S  13.699 ->  17.786
+Life (B3/S23)              b=32    chi=1.054 gain=0.609 -> chi=1.033 | S  16.004 ->  19.646
+Life (B3/S23)              b=128   chi=1.059 gain=0.672 -> chi=1.039 | S  17.483 ->  20.946
+Life (B3/S23)              b=1000  chi=1.063 gain=0.749 -> chi=1.044 | S  14.410 ->  16.389
+Null (B/S)                 b=0     chi=1.039 gain=1.546 -> chi=1.024 | S   0.000 ->   0.000
+Null (B/S)                 b=32    chi=1.069 gain=0.785 -> chi=1.049 | S   0.000 ->   0.000
+Null (B/S)                 b=128   chi=1.069 gain=0.785 -> chi=1.049 | S   0.000 ->   0.000
+Null (B/S)                 b=1000  chi=1.069 gain=0.785 -> chi=1.049 | S   0.000 ->   0.000
+wrote /Users/linus/Library/CloudStorage/pr/projects/cellStates/patternFormation/epiplexity/exp2d/../results2d/a2_shard0.csv

@@ -1,0 +1,13 @@
+rule_name,rule,expected_group,setting,size,channels,tau,p_init,depth,burnin,num_samples,n_runs,epiplexity_mean,epiplexity_std,residual_mean,residual_std,seed_scheme
+Serviettes (B234/S),B234/S,chaotic,32x32_c64,32,64,8,0.5,3,0,512,10,13.751300,0.802224,0.202838,0.000407,"reservoir=SEED+1000*run, data=SEED+9+100000*run, SEED=0, runs 0..9"
+Coral (B3/S45678),B3/S45678,chaotic,32x32_c64,32,64,8,0.5,3,0,512,10,12.753998,1.312745,0.175852,0.003194,"reservoir=SEED+1000*run, data=SEED+10+100000*run, SEED=0, runs 0..9"
+Diamoeba (B35678/S5678),B35678/S5678,chaotic,32x32_c64,32,64,8,0.5,3,0,512,10,12.823440,1.300303,0.183553,0.001579,"reservoir=SEED+1000*run, data=SEED+11+100000*run, SEED=0, runs 0..9"
+Serviettes (B234/S),B234/S,chaotic,32x32_c64,32,64,8,0.5,3,32,512,10,13.487023,1.206879,0.206074,0.000951,"reservoir=SEED+1000*run, data=SEED+9+100000*run, SEED=0, runs 0..9"
+Coral (B3/S45678),B3/S45678,chaotic,32x32_c64,32,64,8,0.5,3,32,512,10,13.225381,1.432439,0.064762,0.001952,"reservoir=SEED+1000*run, data=SEED+10+100000*run, SEED=0, runs 0..9"
+Diamoeba (B35678/S5678),B35678/S5678,chaotic,32x32_c64,32,64,8,0.5,3,32,512,10,14.888509,1.354819,0.037005,0.000710,"reservoir=SEED+1000*run, data=SEED+11+100000*run, SEED=0, runs 0..9"
+Serviettes (B234/S),B234/S,chaotic,32x32_c64,32,64,8,0.5,3,128,512,10,13.617761,1.224334,0.206125,0.000935,"reservoir=SEED+1000*run, data=SEED+9+100000*run, SEED=0, runs 0..9"
+Coral (B3/S45678),B3/S45678,chaotic,32x32_c64,32,64,8,0.5,3,128,512,10,9.828570,1.112715,0.025224,0.001856,"reservoir=SEED+1000*run, data=SEED+10+100000*run, SEED=0, runs 0..9"
+Diamoeba (B35678/S5678),B35678/S5678,chaotic,32x32_c64,32,64,8,0.5,3,128,512,10,13.977745,1.273300,0.007472,0.000387,"reservoir=SEED+1000*run, data=SEED+11+100000*run, SEED=0, runs 0..9"
+Serviettes (B234/S),B234/S,chaotic,32x32_c64,32,64,8,0.5,3,1000,512,10,13.492490,1.244391,0.206104,0.000882,"reservoir=SEED+1000*run, data=SEED+9+100000*run, SEED=0, runs 0..9"
+Coral (B3/S45678),B3/S45678,chaotic,32x32_c64,32,64,8,0.5,3,1000,512,10,7.813565,0.871279,0.008558,0.000666,"reservoir=SEED+1000*run, data=SEED+10+100000*run, SEED=0, runs 0..9"
+Diamoeba (B35678/S5678),B35678/S5678,chaotic,32x32_c64,32,64,8,0.5,3,1000,512,10,6.637006,0.569300,0.000068,0.000019,"reservoir=SEED+1000*run, data=SEED+11+100000*run, SEED=0, runs 0..9"
