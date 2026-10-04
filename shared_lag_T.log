@@ -1,0 +1,145 @@
+T1 1.8630162109419133e-14 1.8630162109419133e-14 True
+[1/143     32s] {'case': 'T2', 'feat': '1D', 'draw': 0}
+[2/143     35s] {'case': 'T2', 'feat': '1D', 'draw': 2}
+[3/143     35s] {'case': 'T2', 'feat': '1D', 'draw': 1}
+[4/143    544s] {'case': 'T2', 'feat': '2D', 'draw': 1}
+[5/143    727s] {'case': 'T2', 'feat': '2D', 'draw': 2}
+[6/143    746s] {'case': 'T2', 'feat': '2D', 'draw': 0}
+[7/143   1624s] {'case': 'T3', 'chain': 'no_survival', 'feat': '2D', 'seed': 2}
+[8/143   1991s] {'case': 'T3', 'chain': 'no_survival', 'feat': '2D', 'seed': 3}
+[9/143   2084s] {'case': 'T3', 'chain': 'no_survival', 'feat': '2D', 'seed': 5}
+[10/143   2160s] {'case': 'T3', 'chain': 'no_survival', 'feat': '2D', 'seed': 1}
+[11/143   2201s] {'case': 'T3', 'chain': 'no_survival', 'feat': '1D', 'seed': 0}
+[12/143   2227s] {'case': 'T3', 'chain': 'no_survival', 'feat': '1D', 'seed': 1}
+[13/143   2264s] {'case': 'T3', 'chain': 'no_survival', 'feat': '2D', 'seed': 4}
+[14/143   2308s] {'case': 'T3', 'chain': 'no_survival', 'feat': '1D', 'seed': 2}
+[15/143   2326s] {'case': 'T3', 'chain': 'no_survival', 'feat': '2D', 'seed': 0}
+[16/143   2349s] {'case': 'T3', 'chain': 'no_survival', 'feat': '1D', 'seed': 3}
+[17/143   2365s] {'case': 'T3', 'chain': 'no_survival', 'feat': '2D', 'seed': 6}
+[18/143   2387s] {'case': 'T3', 'chain': 'no_survival', 'feat': '1D', 'seed': 4}
+[19/143   2413s] {'case': 'T3', 'chain': 'no_survival', 'feat': '2D', 'seed': 7}
+[20/143   2423s] {'case': 'T3', 'chain': 'no_survival', 'feat': '1D', 'seed': 5}
+[21/143   2498s] {'case': 'T3', 'chain': 'no_survival', 'feat': '1D', 'seed': 7}
+[22/143   2521s] {'case': 'T3', 'chain': 'no_survival', 'feat': '1D', 'seed': 6}
+[23/143   2530s] {'case': 'T3', 'chain': 'no_survival', 'feat': '1D', 'seed': 8}
+[24/143   2552s] {'case': 'T3', 'chain': 'no_survival', 'feat': '1D', 'seed': 9}
+[25/143   2574s] {'case': 'T3', 'chain': 'no_survival', 'feat': '2D', 'seed': 8}
+[26/143   3465s] {'case': 'T3', 'chain': 'no_survival', 'feat': '2D', 'seed': 9}
+[27/143   3550s] {'case': 'T3', 'chain': 'persistent', 'feat': '2D', 'seed': 5}
+[28/143   4444s] {'case': 'T3', 'chain': 'persistent', 'feat': '2D', 'seed': 4}
+[29/143   4564s] {'case': 'T3', 'chain': 'persistent', 'feat': '2D', 'seed': 6}
+[30/143   4564s] {'case': 'T3', 'chain': 'persistent', 'feat': '2D', 'seed': 0}
+[31/143   4566s] {'case': 'T3', 'chain': 'persistent', 'feat': '1D', 'seed': 0}
+[32/143   4704s] {'case': 'T3', 'chain': 'persistent', 'feat': '1D', 'seed': 1}
+[33/143   4706s] {'case': 'T3', 'chain': 'persistent', 'feat': '1D', 'seed': 3}
+[34/143   4714s] {'case': 'T3', 'chain': 'persistent', 'feat': '1D', 'seed': 2}
+[35/143   4826s] {'case': 'T3', 'chain': 'persistent', 'feat': '1D', 'seed': 6}
+[36/143   4827s] {'case': 'T3', 'chain': 'persistent', 'feat': '1D', 'seed': 4}
+[37/143   4847s] {'case': 'T3', 'chain': 'persistent', 'feat': '1D', 'seed': 5}
+[38/143   4872s] {'case': 'T3', 'chain': 'persistent', 'feat': '2D', 'seed': 2}
+[39/143   4948s] {'case': 'T3', 'chain': 'persistent', 'feat': '2D', 'seed': 1}
+[40/143   4959s] {'case': 'T3', 'chain': 'persistent', 'feat': '1D', 'seed': 8}
+[41/143   4965s] {'case': 'T4', 'kind': 'frozen', 'feat': '1D', 'draw': 0}
+[42/143   4965s] {'case': 'T3', 'chain': 'persistent', 'feat': '1D', 'seed': 7}
+[43/143   4976s] {'case': 'T4', 'kind': 'period2', 'feat': '1D (rule 110)', 'draw': 0}
+[44/143   4981s] {'case': 'T4', 'kind': 'frozen', 'feat': '1D', 'draw': 1}
+[45/143   4991s] {'case': 'T4', 'kind': 'frozen', 'feat': '2D', 'draw': 0}
+[46/143   4993s] {'case': 'T4', 'kind': 'period2', 'feat': '1D (rule 110)', 'draw': 1}
+[47/143   5002s] {'case': 'T3', 'chain': 'persistent', 'feat': '1D', 'seed': 9}
+[48/143   5008s] {'case': 'T4', 'kind': 'frozen', 'feat': '1D', 'draw': 2}
+[49/143   5011s] {'case': 'T4', 'kind': 'period2', 'feat': '1D (rule 110)', 'draw': 2}
+[50/143   5094s] {'case': 'T4', 'kind': 'frozen', 'feat': '2D', 'draw': 1}
+[51/143   5094s] {'case': 'T3', 'chain': 'persistent', 'feat': '2D', 'seed': 7}
+[52/143   5108s] {'case': 'T3', 'chain': 'persistent', 'feat': '2D', 'seed': 3}
+[53/143   5119s] {'case': 'T4', 'kind': 'frozen', 'feat': '2D', 'draw': 2}
+[54/143   5714s] {'case': 'T3', 'chain': 'persistent', 'feat': '2D', 'seed': 8}
+[55/143   5816s] {'case': 'T3', 'chain': 'persistent', 'feat': '2D', 'seed': 9}
+[56/143   5826s] {'case': 'T5', 'feat': '2D', 'p': 0.5, 'seed': 6}
+[57/143   5850s] {'case': 'T5', 'feat': '2D', 'p': 0.5, 'seed': 5}
+[58/143   5921s] {'case': 'T5', 'feat': '2D', 'p': 0.5, 'seed': 0}
+[59/143   5944s] {'case': 'T5', 'feat': '2D', 'p': 0.5, 'seed': 2}
+[60/143   5944s] {'case': 'T5', 'feat': '2D', 'p': 0.5, 'seed': 3}
+[61/143   5947s] {'case': 'T5', 'feat': '2D', 'p': 0.5, 'seed': 1}
+[62/143   6272s] {'case': 'T5', 'feat': '2D', 'p': 0.5, 'seed': 4}
+[63/143   6697s] {'case': 'T5', 'feat': '2D', 'p': 0.5, 'seed': 7}
+[64/143   6894s] {'case': 'T5', 'feat': '2D', 'p': 0.5, 'seed': 8}
+[65/143   6898s] {'case': 'T5', 'feat': '2D', 'p': 0.5, 'seed': 13}
+[66/143   6950s] {'case': 'T5', 'feat': '2D', 'p': 0.5, 'seed': 9}
+[67/143   6983s] {'case': 'T5', 'feat': '2D', 'p': 0.5, 'seed': 11}
+[68/143   7017s] {'case': 'T5', 'feat': '2D', 'p': 0.5, 'seed': 14}
+[69/143   7111s] {'case': 'T5', 'feat': '2D', 'p': 0.5, 'seed': 10}
+[70/143   7146s] {'case': 'T5', 'feat': '2D', 'p': 0.5, 'seed': 12}
+[71/143   7524s] {'case': 'T5', 'feat': '2D', 'p': 0.5, 'seed': 15}
+[72/143   7675s] {'case': 'T5', 'feat': '2D', 'p': 0.5, 'seed': 16}
+[73/143   7683s] {'case': 'T5', 'feat': '2D', 'p': 0.2, 'seed': 2}
+[74/143   7942s] {'case': 'T5', 'feat': '2D', 'p': 0.2, 'seed': 0}
+[75/143   7945s] {'case': 'T5', 'feat': '2D', 'p': 0.5, 'seed': 17}
+[76/143   8052s] {'case': 'T5', 'feat': '2D', 'p': 0.5, 'seed': 18}
+[77/143   8069s] {'case': 'T5', 'feat': '2D', 'p': 0.2, 'seed': 1}
+[78/143   8142s] {'case': 'T5', 'feat': '2D', 'p': 0.5, 'seed': 19}
+[79/143   8343s] {'case': 'T5', 'feat': '2D', 'p': 0.2, 'seed': 3}
+[80/143   8410s] {'case': 'T5', 'feat': '2D', 'p': 0.2, 'seed': 4}
+[81/143   8516s] {'case': 'T5', 'feat': '2D', 'p': 0.2, 'seed': 6}
+[82/143   8682s] {'case': 'T5', 'feat': '2D', 'p': 0.2, 'seed': 5}
+[83/143   8958s] {'case': 'T5', 'feat': '2D', 'p': 0.2, 'seed': 7}
+[84/143   9048s] {'case': 'T5', 'feat': '2D', 'p': 0.2, 'seed': 8}
+[85/143   9060s] {'case': 'T5', 'feat': '2D', 'p': 0.2, 'seed': 9}
+[86/143   9100s] {'case': 'T5', 'feat': '2D', 'p': 0.2, 'seed': 10}
+[87/143   9263s] {'case': 'T5', 'feat': '2D', 'p': 0.2, 'seed': 11}
+[88/143   9283s] {'case': 'T5', 'feat': '2D', 'p': 0.2, 'seed': 12}
+[89/143   9401s] {'case': 'T5', 'feat': '1D', 'p': 0.5, 'seed': 0}
+[90/143   9430s] {'case': 'T5', 'feat': '1D', 'p': 0.5, 'seed': 1}
+[91/143   9485s] {'case': 'T5', 'feat': '1D', 'p': 0.5, 'seed': 2}
+[92/143   9497s] {'case': 'T5', 'feat': '2D', 'p': 0.2, 'seed': 15}
+[93/143   9508s] {'case': 'T5', 'feat': '1D', 'p': 0.5, 'seed': 3}
+[94/143   9525s] {'case': 'T5', 'feat': '2D', 'p': 0.2, 'seed': 13}
+[95/143   9536s] {'case': 'T5', 'feat': '2D', 'p': 0.2, 'seed': 14}
+[96/143   9599s] {'case': 'T5', 'feat': '1D', 'p': 0.5, 'seed': 4}
+[97/143   9637s] {'case': 'T5', 'feat': '1D', 'p': 0.5, 'seed': 6}
+[98/143   9643s] {'case': 'T5', 'feat': '1D', 'p': 0.5, 'seed': 5}
+[99/143   9646s] {'case': 'T5', 'feat': '1D', 'p': 0.5, 'seed': 8}
+[100/143   9652s] {'case': 'T5', 'feat': '1D', 'p': 0.5, 'seed': 7}
+[101/143   9672s] {'case': 'T5', 'feat': '1D', 'p': 0.5, 'seed': 9}
+[102/143   9753s] {'case': 'T5', 'feat': '1D', 'p': 0.5, 'seed': 10}
+[103/143   9753s] {'case': 'T5', 'feat': '2D', 'p': 0.2, 'seed': 16}
+[104/143   9766s] {'case': 'T5', 'feat': '1D', 'p': 0.5, 'seed': 11}
+[105/143   9769s] {'case': 'T5', 'feat': '1D', 'p': 0.5, 'seed': 12}
+[106/143   9778s] {'case': 'T5', 'feat': '1D', 'p': 0.5, 'seed': 14}
+[107/143   9779s] {'case': 'T5', 'feat': '1D', 'p': 0.5, 'seed': 13}
+[108/143   9833s] {'case': 'T5', 'feat': '1D', 'p': 0.5, 'seed': 15}
+[109/143   9842s] {'case': 'T5', 'feat': '1D', 'p': 0.2, 'seed': 0}
+[110/143   9866s] {'case': 'T5', 'feat': '1D', 'p': 0.5, 'seed': 16}
+[111/143   9883s] {'case': 'T5', 'feat': '1D', 'p': 0.5, 'seed': 18}
+[112/143   9889s] {'case': 'T5', 'feat': '1D', 'p': 0.5, 'seed': 19}
+[113/143   9889s] {'case': 'T5', 'feat': '2D', 'p': 0.2, 'seed': 17}
+[114/143   9891s] {'case': 'T5', 'feat': '1D', 'p': 0.5, 'seed': 17}
+[115/143   9892s] {'case': 'T5', 'feat': '1D', 'p': 0.2, 'seed': 1}
+[116/143   9894s] {'case': 'T5', 'feat': '1D', 'p': 0.2, 'seed': 2}
+[117/143   9913s] {'case': 'T5', 'feat': '1D', 'p': 0.2, 'seed': 3}
+[118/143   9921s] {'case': 'T5', 'feat': '1D', 'p': 0.2, 'seed': 5}
+[119/143   9922s] {'case': 'T5', 'feat': '2D', 'p': 0.2, 'seed': 19}
+[120/143   9931s] {'case': 'T5', 'feat': '1D', 'p': 0.2, 'seed': 9}
+[121/143   9933s] {'case': 'T5', 'feat': '1D', 'p': 0.2, 'seed': 4}
+[122/143   9937s] {'case': 'T5', 'feat': '1D', 'p': 0.2, 'seed': 7}
+[123/143   9938s] {'case': 'T5', 'feat': '1D', 'p': 0.2, 'seed': 6}
+[124/143   9939s] {'case': 'T5', 'feat': '1D', 'p': 0.2, 'seed': 8}
+[125/143   9947s] {'case': 'T5', 'feat': '2D', 'p': 0.2, 'seed': 18}
+[126/143   9954s] {'case': 'T5', 'feat': '1D', 'p': 0.2, 'seed': 12}
+[127/143   9960s] {'case': 'T5', 'feat': '1D', 'p': 0.2, 'seed': 10}
+[128/143   9963s] {'case': 'T5', 'feat': '1D', 'p': 0.2, 'seed': 11}
+[129/143   9963s] {'case': 'T5', 'feat': '1D', 'p': 0.2, 'seed': 13}
+[130/143   9976s] {'case': 'T5', 'feat': '1D', 'p': 0.2, 'seed': 14}
+[131/143   9978s] {'case': 'T6', 'draw': 0}
+[132/143   9980s] {'case': 'T5', 'feat': '1D', 'p': 0.2, 'seed': 17}
+[133/143   9980s] {'case': 'T5', 'feat': '1D', 'p': 0.2, 'seed': 15}
+[134/143   9982s] {'case': 'T6', 'draw': 1}
+[135/143   9982s] {'case': 'T5', 'feat': '1D', 'p': 0.2, 'seed': 16}
+[136/143   9983s] {'case': 'T6', 'draw': 2}
+[137/143   9987s] {'case': 'T5', 'feat': '1D', 'p': 0.2, 'seed': 18}
+[138/143   9988s] {'case': 'F64', 'rule': 54}
+[139/143   9989s] {'case': 'T5', 'feat': '1D', 'p': 0.2, 'seed': 19}
+[140/143   9989s] {'case': 'F64', 'rule': 110}
+[141/143   9997s] {'case': 'F64', 'rule': 184}
+[142/143  10038s] {'case': 'F64', 'rule': 30}
+[143/143  10049s] {'case': 'F64', 'rule': 90}
+done T in 10050s

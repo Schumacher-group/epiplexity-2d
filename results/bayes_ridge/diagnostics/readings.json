@@ -1,0 +1,6 @@
+{
+ "D1": "No Bernoulli horizon hit the alpha floor (smallest alpha_hat 1.3e-5), but complete separation is common: every 1D horizon at tau = 1, 2 and 39-42 % at tau >= 3 are separated, carrying 17 % of 1D Bernoulli S_B; in 2D LwoD (100 % of horizons), Stains (95 %), Vote (86 %), Maze (40 %) and Diamoeba (10 %) are separated, carrying 92-100 % of LwoD, Stains and Vote's Bernoulli S_B (Vote 83 %). Per-horizon KL correlates with the near-saturated fraction at rho = -0.51 in 2D and 0.08 in 1D.",
+ "D2": "In all 1,760 draws the feature rank equals distinct windows - 1 and the lambda = 1e-10 readout reproduces E[y_tau | window] to at most 7.3e-8, so its cross-draw spread equals the table's own sampling range, whereas the published lambda = 0.03 readout deviates from the table by a median of 1.2e-3 and up to 1.2 (rule 25, w63).",
+ "D3": "In 2D the Gaussian floor was hit only in one Diamoeba draw at 16x16 (all 32 horizons, 10.9 % of that cell's S_B); Serviettes has no floor hits at any board, so the P2 denominator stays tau = 1 and the verdict (not held) is unchanged.",
+ "D4": "The released float32 ranking and the float64 recomputation agree at Spearman 0.9974 with the same top ten in the same order, float64 being 0.04-0.33 bits lower across the top ten."
+}

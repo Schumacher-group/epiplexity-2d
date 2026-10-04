@@ -8,3 +8,6 @@ __pycache__/
 
 # OS
 .DS_Store
+
+# Crash-safety copies of rows written to the final CSVs
+*.incremental.csv

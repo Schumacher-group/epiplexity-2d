@@ -1,0 +1,9 @@
+| test | criterion | result |
+|---|---|---|
+| T1 (gated) | exact KL = log-det = decomposition to 1e-8 | PASS |
+| T2 (gated) | global flip and rotation x5, relative change < 1e-6 | PASS |
+| T3 | K^beta(32) - K^beta(4) <= 12 bits, every chain and feature set | FAIL |
+| T4 | sum_(tau>=2) K^h + K^beta <= 79.9 bits | PASS |
+| T5 | null reference (no criterion) | reported |
+| T6 | inserted duplicate (report only) | reported |
+| float64 1D check | S_CR within 1e-4 of saved, five rules | PASS |
